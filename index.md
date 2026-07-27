@@ -2,9 +2,8 @@
 title: Politique de confidentialité — Essaby
 ---
 
-# Politique de confidentialité — Essaby
 
-**Dernière mise à jour : 23 juillet 2026**
+**Dernière mise à jour : 27 juillet 2026**
 
 Essaby est une application de mise en relation entre producteurs, transporteurs et acheteurs de produits agricoles en Afrique de l'Ouest. Cette politique explique quelles données nous collectons, pourquoi, et quels sont vos droits.
 
@@ -88,21 +87,36 @@ Pour toute autre demande : **jorddyagbota@gmail.com** — réponse sous 30 jours
 - Bénin : Autorité de Protection des Données Personnelles (APDP) — apdp.bj
 - Union européenne : CNIL ou autorité de votre pays de résidence
 
-## 9. Sécurité
+## 9. Contenu publié, signalement et blocage
+
+Les annonces, avis (écrits et vocaux) et messages sont des contenus publiés par
+les utilisateurs. Essaby applique une **tolérance zéro** envers les contenus
+offensants, frauduleux ou les comportements abusifs.
+
+Depuis l'application, vous pouvez à tout moment :
+- **Signaler** une annonce, un profil ou un avis (bouton « Signaler ») ;
+- **Bloquer** un utilisateur : vous ne verrez plus ses contenus et il ne verra
+  plus les vôtres. La gestion de vos blocages se trouve dans **Profil →
+  Confidentialité → Utilisateurs bloqués**.
+
+Notre équipe examine chaque signalement et retire les contenus, ou suspend les
+comptes concernés, sous 24 heures.
+
+## 10. Sécurité
 
 Les échanges sont chiffrés en HTTPS. L'accès aux données est restreint par des règles de sécurité au niveau de chaque enregistrement, et toute action d'administration est journalisée.
 
 La connexion se fait **sans mot de passe**, par code à usage unique envoyé par SMS. **Ne communiquez jamais ce code à un tiers** — aucun membre de l'équipe Essaby ne vous le demandera.
 
-## 10. Mineurs
+## 11. Mineurs
 
 Essaby n'est pas destinée aux personnes de moins de 18 ans. Nous ne collectons pas sciemment leurs données. Si vous constatez qu'un mineur utilise le service, contactez-nous.
 
-## 11. Modifications
+## 12. Modifications
 
 Toute modification substantielle vous sera notifiée dans l'application. La date en haut de page indique la dernière mise à jour.
 
-## 12. Contact
+## 13. Contact
 
 **jorddyagbota@gmail.com**
 
