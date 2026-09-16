@@ -1,11 +1,11 @@
 ---
-title: Politique de confidentialité — Essaby
+title: Politique de confidentialité — Essaby Agro
 ---
 
 
 **Dernière mise à jour : 27 juillet 2026**
 
-Essaby est une application de mise en relation entre producteurs, transporteurs et acheteurs de produits agricoles en Afrique de l'Ouest. Cette politique explique quelles données nous collectons, pourquoi, et quels sont vos droits.
+Essaby Agro est une application de mise en relation entre producteurs, transporteurs et acheteurs de produits agricoles en Afrique de l'Ouest. Cette politique explique quelles données nous collectons, pourquoi, et quels sont vos droits.
 
 **Responsable du traitement :** Cokou Agbota — jorddyagbota@gmail.com
 

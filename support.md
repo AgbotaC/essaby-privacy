@@ -1,8 +1,8 @@
 ---
-title: Support — Essaby
+title: Support — Essaby Agro
 ---
 
-# Support Essaby
+# Support Essaby Agro
 
 Essaby met en relation **producteurs**, **transporteurs** et **acheteurs** de
 produits agricoles en Afrique de l'Ouest.

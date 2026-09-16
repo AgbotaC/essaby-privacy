@@ -1,10 +1,10 @@
 ---
-title: Supprimer mon compte — Essaby
+title: Supprimer mon compte — Essaby Agro
 ---
 
-# Supprimer mon compte Essaby
+# Supprimer mon compte Essaby Agro
 
-**Essaby** est une application de mise en relation entre producteurs agricoles,
+**Essaby Agro** est une application de mise en relation entre producteurs agricoles,
 transporteurs et acheteurs en Afrique de l'Ouest, éditée par **Jorddy Agbota**.
 
 Vous pouvez supprimer votre compte et les données associées **directement depuis
@@ -14,7 +14,7 @@ l'application**, sans nous contacter, en moins d'une minute.
 
 ## Procédure, depuis l'application
 
-1. Ouvrez Essaby et connectez-vous avec votre numéro de téléphone.
+1. Ouvrez Essaby Agro et connectez-vous avec votre numéro de téléphone.
 2. Touchez l'onglet **Profil**, en bas à droite.
 3. Faites défiler jusqu'en bas de l'écran.
 4. Touchez le bouton rouge **« Supprimer mon compte »**.
